@@ -9,7 +9,7 @@ export default function Home() {
 
       <div className="mt-8 flex gap-4">
         <a
-          href="/auth/iniciar-sesion"
+          href="/auth/login"
           className="px-6 py-3 bg-blue-600 rounded-lg hover:bg-blue-700 transition font-medium"
         >
           Iniciar Sesión
